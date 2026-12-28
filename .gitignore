@@ -1,0 +1,12 @@
+# makepkg working dirs and artifacts
+src/
+pkg/
+*.pkg.tar.zst
+*.tar.gz
+*.tar.bz2
+*.deb
+*.rpm
+
+# verification leftovers
+.verify/
+*.log
